@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
+
+# API credentials and environment variables
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Restricted healthcare datasets
+mimic-iv-3.1/
+mimic-iv/
+data/raw/
+data/restricted/
+
+# Local dataset files
+diabetic_data.csv
+IDS_mapping.csv
+
+# Patient-level prediction caches
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files
+*.log
+*.tmp

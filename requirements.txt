@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+torch
+fairlearn
+tqdm
+ucimlrepo
+tabpfn-client
+jupyter
+notebook
+ipykernel

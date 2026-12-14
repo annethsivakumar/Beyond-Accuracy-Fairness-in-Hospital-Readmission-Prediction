@@ -616,7 +616,6 @@ Detailed experimental findings and their interpretation are presented in the acc
 | TabPFN | Tabular foundation model classification |
 | Fairlearn | Fairness-aware threshold optimization |
 | TypeSafe SDK | Jev model integration |
-| UCI ML Repository | Dataset retrieval |
 
 ## Limitations
 

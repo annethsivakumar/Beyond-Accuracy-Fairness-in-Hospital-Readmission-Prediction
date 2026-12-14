@@ -148,8 +148,6 @@ Fairlearn adjusts classification decisions to target parity in true-positive and
 
 The implemented FairICP-style approach combines group-specific threshold adjustments with inductive conformal prediction to identify uncertain predictions.
 
-Unlike conventional classifiers, conformal prediction may return multiple possible outcomes or an empty prediction set. Only singleton prediction sets receive an automated classification, while other encounters are deferred.
-
 ### Statistical Analysis
 
 Patient-clustered bootstrap resampling is used to estimate uncertainty while accounting for multiple hospital encounters associated with the same patient.
@@ -361,9 +359,7 @@ pip install -r requirements.txt
 Alternatively, install the principal dependencies manually:
 
 ```bash
-pip install numpy pandas matplotlib scikit-learn
-pip install xgboost torch fairlearn tqdm ucimlrepo
-pip install scipy jupyter notebook ipykernel
+pip install numpy pandas matplotlib scikit-learn xgboost torch fairlearn tqdm ucimlrepo scipy jupyter notebook ipykernel
 ```
 
 Depending on the selected model configuration, additional packages may be required:
@@ -627,7 +623,6 @@ Detailed experimental findings and their interpretation are presented in the acc
 | Fairlearn | Fairness-aware threshold optimization |
 | TypeSafe SDK | Jev model integration |
 | UCI ML Repository | Dataset retrieval |
-| LaTeX / Overleaf | Academic research documentation |
 
 ## Limitations
 
@@ -644,18 +639,6 @@ The experimental methodology is subject to several limitations:
 - Unadjusted exploratory statistical comparisons may be affected by multiple testing.
 - External API-based models may change over time, affecting reproducibility.
 
-The implemented FairICP-style approach is an adaptation of the original research methodology rather than a verified reproduction of every implementation detail.
-
-## Data Availability and Privacy
-
-The Diabetes 130-US Hospitals dataset is publicly available through the UCI Machine Learning Repository.
-
-MIMIC-IV is subject to PhysioNet credentialing and data-use requirements. Researchers must independently obtain authorized access before reproducing experiments involving MIMIC-IV.
-
-This replication package is intended to provide experimental code, preprocessing procedures, permitted aggregate outputs, and visualizations.
-
-Restricted patient-level records, individual prediction caches, API credentials, and other sensitive information must not be redistributed through the public repository.
-
 ## Reproducibility
 
 A fixed random seed of 42 is used to improve experimental reproducibility.
@@ -670,5 +653,3 @@ However, exact numerical outputs may vary depending on:
 - Model training nondeterminism.
 
 Cached predictions may be reused between RQ1 and RQ2 to reduce computational requirements and maintain consistency between experiments.
-
-Patient-level prediction caches should remain local and must not be publicly distributed when subject to dataset access restrictions.

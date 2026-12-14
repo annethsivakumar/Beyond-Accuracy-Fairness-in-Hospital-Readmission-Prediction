@@ -1,12 +1,6 @@
 
 # Beyond Accuracy: Fairness in Hospital Readmission Prediction
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Fairness-green)
-![Healthcare](https://img.shields.io/badge/Domain-Healthcare-red)
-![Research](https://img.shields.io/badge/Project-Academic%20Research-purple)
-
 ## Overview
 
 Machine learning models are increasingly used in healthcare to predict patient outcomes and support clinical decision-making. However, strong overall predictive performance does not necessarily indicate that a model performs equally well across demographic groups.

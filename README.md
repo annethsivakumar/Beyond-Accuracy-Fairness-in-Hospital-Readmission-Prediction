@@ -296,8 +296,6 @@ Beyond-Accuracy-Fairness-in-Hospital-Readmission-Prediction/
     └── rq2_primary_replication_heatmap.png
 ```
 
-Raw datasets, API credentials, and restricted patient-level prediction caches are excluded from the intended public repository structure.
-
 ### Notebook Descriptions
 
 | Notebook | Purpose |
